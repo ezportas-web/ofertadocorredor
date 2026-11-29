@@ -45,6 +45,7 @@ h1{font:34px/1.05 Anton,Impact,sans-serif;margin:0 0 8px;text-wrap:balance;lette
 .btn:active{transform:translateY(3px);box-shadow:none}
 .btn:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .nota{font-size:13px;color:var(--mute);margin:10px 0 0;text-align:center}
+.preco{margin:0 0 12px}.preco b{display:block;font:40px/1 Anton,Impact,sans-serif;color:var(--red);letter-spacing:.3px}.preco span{display:block;font-weight:800;margin-top:6px}.preco small{display:block;color:var(--mute);font-size:12px;margin-top:4px}
 .resumo{margin:18px 0 12px}
 ul.itens{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 ul.itens li{background:var(--card);border-radius:10px;padding:11px 14px 11px 40px;position:relative;font-weight:600}
@@ -99,7 +100,8 @@ let P=[];
 const topo=num=>`<header class="top"><a class="marca" href="${HOME}" aria-label="Início"><img src="img/logo.jpg" alt=""><b>OFERTA DO CORREDOR</b></a>${num?`<span class="num">Nº ${esc(num)}</span>`:''}</header>`;
 const rodape=()=>`<footer><nav><a href="${GRUPO_LINK}" target="_blank" rel="noopener">Grupo no WhatsApp</a><a href="${ZAP_CANAL}" target="_blank" rel="noopener">Canal no WhatsApp</a><a href="${IG}" target="_blank" rel="noopener">Instagram</a><a href="${TT}" target="_blank" rel="noopener">TikTok</a></nav>Somos afiliados: quando você compra pelos nossos links, podemos ganhar uma comissão, sem nenhum custo a mais para você. Preço, estoque, entrega e garantia são de responsabilidade da loja. Os descontos podem acabar a qualquer momento.</footer>`;
 const zap=()=>`<div class="zap"><p>Quer receber uma oferta nova todo dia? Entre no nosso grupo do WhatsApp. Só a gente posta, sem bagunça.</p><a class="btn" href="${GRUPO_LINK}" target="_blank" rel="noopener">Entrar no grupo de ofertas</a></div>`;
-const botoes=p=>`${p.ml?`<a class="btn ml" href="${esc(p.ml)}" target="_blank" rel="noopener">Comprar pelo Mercado Livre</a>`:''}${p.shopee?`<a class="btn sp" href="${esc(p.shopee)}" target="_blank" rel="noopener">Comprar pela Shopee</a>`:''}<p class="nota">Clique para ver o preço com desconto de hoje</p>`;
+const precoBox=p=>p.preco?`<div class="preco"><b>R$ ${esc(p.preco)}</b>${p.parcelas?`<span>${esc(p.parcelas)}</span>`:''}<small>Preço e condições sujeitos a alterações.</small></div>`:'';
+const botoes=p=>`${p.ml?`<a class="btn ml" href="${esc(p.ml)}" target="_blank" rel="noopener">Comprar pelo Mercado Livre</a>`:''}${p.shopee?`<a class="btn sp" href="${esc(p.shopee)}" target="_blank" rel="noopener">Comprar pela Shopee</a>`:''}<p class="nota">${p.preco?'Confira o preço atualizado na loja':'Clique para ver o preço com desconto de hoje'}</p>`;
 
 function produto(p){
   const outros=P.filter(o=>o.id!==p.id).slice(-3).reverse();
@@ -108,7 +110,7 @@ function produto(p){
   <div class="box">
     <h1>${esc(p.nome)}</h1>
     <p class="chamada">${esc(p.chamada)}</p>
-    ${botoes(p)}
+    ${precoBox(p)}${botoes(p)}
     <p class="resumo">${esc(p.resumo)}</p>
     <ul class="itens">${p.itens.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
     <h2>Fotos</h2>
