@@ -1,435 +1,457 @@
 [
-{
-"id": "01",
-"nome": "Kit 10 Potes de Vidro Herméticos 640 ml",
-"chamada": "Chega de pote manchado e tampa que não fecha.",
-"resumo": "Tampa com trava e vedação de silicone: não vaza nada. Vai do freezer direto pro forno e pro micro-ondas, e a marmita da semana fica resolvida.",
-"itens": [
-"10 potes de 640 ml cada",
-"Tampa com 4 travas e anel de silicone",
-"Vidro borossilicato: freezer, forno e micro-ondas",
-"Não pega cheiro nem mancha como o plástico"
-],
-"video": "v/01.mp4",
-"poster": "img/01_poster.jpg",
-"fotos": [
-"img/01_1.jpg",
-"img/01_3.jpg",
-"img/01_4.jpg",
-"img/01_5.jpg",
-"img/01_2.jpg"
-],
-"ml": "https://meli.la/2nf4PtS",
-"shopee": ""
-},
-{
-"id": "02",
-"nome": "Lixeira Inteligente com Sensor 16 L",
-"chamada": "Passou a mão, ela abre sozinha.",
-"resumo": "Sem encostar e sem pedal: muito mais higiene na cozinha, no banheiro ou no escritório. Bateria recarregável e fecha sozinha depois de alguns segundos.",
-"itens": [
-"Abre com sensor de aproximação",
-"3 jeitos de abrir: sensor, toque ou botão",
-"16 litros",
-"Bateria recarregável por cabo USB-C"
-],
-"video": "v/02.mp4",
-"poster": "img/02_poster.jpg",
-"fotos": [
-"img/02_2.jpg",
-"img/02_1.jpg",
-"img/02_3.jpg",
-"img/02_4.jpg",
-"img/02_5.jpg"
-],
-"ml": "https://meli.la/1bNw49b",
-"shopee": ""
-},
-{
-"id": "03",
-"nome": "Mini Mixer Elétrico 2 em 1 Recarregável",
-"chamada": "Café cremoso e vitamina batida em segundos.",
-"resumo": "Uma haste faz espuma no café e no leite, a outra bate vitamina, ovo e shake. Recarrega no USB, sem pilha, e cabe na gaveta ou na bolsa.",
-"itens": [
-"2 hastes: espumador e batedor",
-"3 velocidades",
-"Recarregável por USB, sem pilha",
-"Pequeno: cabe na gaveta e na bolsa"
-],
-"video": "v/03.mp4",
-"poster": "img/03_poster.jpg",
-"fotos": [
-"img/03_1.jpg",
-"img/03_2.jpg",
-"img/03_3.jpg",
-"img/03_4.jpg",
-"img/03_5.jpg"
-],
-"ml": "https://meli.la/1DWcZ6B",
-"shopee": ""
-},
-{
-"id": "04",
-"nome": "Kit 12 Utensílios de Silicone com Cabo de Madeira",
-"chamada": "Sua panela antiaderente agradece.",
-"resumo": "Concha, espátula, pegador e tudo o que a cozinha pede, com um balde para deixar organizado na bancada. Não risca a panela e lava fácil.",
-"itens": [
-"12 utensílios + balde organizador",
-"Silicone que aguenta até 230 °C",
-"Não risca panela antiaderente",
-"Cabo de madeira, fácil de lavar"
-],
-"video": "v/04.mp4",
-"poster": "img/04_poster.jpg",
-"fotos": [
-"img/04_1.jpg",
-"img/04_2.jpg",
-"img/04_3.jpg",
-"img/04_4.jpg",
-"img/04_5.jpg"
-],
-"ml": "https://meli.la/1BxJz6y",
-"shopee": ""
-},
-{
-"id": "05",
-"nome": "Porta-Temperos Giratório com 9 Potes de Vidro",
-"chamada": "Acabou a bagunça dos temperos.",
-"resumo": "Gira e pega o tempero na hora. Os potes de vidro têm tampa com regulagem, e a bancada fica organizada e bonita.",
-"itens": [
-"9 potes de vidro",
-"Base giratória",
-"Tampa com 3 níveis de regulagem",
-"Deixa a bancada organizada"
-],
-"video": "v/05.mp4",
-"poster": "img/05_poster.jpg",
-"fotos": [
-"img/05_1.jpg",
-"img/05_2.jpg",
-"img/05_3.jpg",
-"img/05_4.jpg",
-"img/05_5.jpg"
-],
-"ml": "https://meli.la/1FJ25zc",
-"shopee": ""
-},
-{
-"id": "06",
-"nome": "Escorredor de Louça 2 Andares em Aço",
-"chamada": "Cabe muito mais louça no mesmo espaço.",
-"resumo": "Dois andares para prato, copo e talher, com lugar para a tábua de corte. A água escorre direto para a pia pela bica giratória.",
-"itens": [
-"2 andares em aço",
-"Porta-talheres e suporte para tábua",
-"Bica giratória que escorre para a pia",
-"Ganha espaço na bancada"
-],
-"video": "v/06.mp4",
-"poster": "img/06_poster.jpg",
-"fotos": [
-"img/06_1.jpg",
-"img/06_2.jpg",
-"img/06_3.jpg",
-"img/06_4.jpg",
-"img/06_5.jpg"
-],
-"ml": "https://meli.la/2Q8CMvz",
-"shopee": ""
-},
-{
-"id": "07",
-"nome": "Kit 10 Sacos a Vácuo com Bomba Manual",
-"chamada": "Roupa de cama e casaco ocupando muito menos espaço.",
-"resumo": "Coloca a roupa, fecha o zíper e tira o ar com a bomba: o volume diminui na hora. Ótimo para edredom, casaco e mala de viagem.",
-"itens": [
-"10 sacos + bomba manual",
-"Reduz o volume das roupas",
-"Protege contra mofo, poeira e umidade",
-"Ideal para guarda-roupa e viagem"
-],
-"video": "v/07.mp4",
-"poster": "img/07_poster.jpg",
-"fotos": [
-"img/07_1.jpg",
-"img/07_2.jpg",
-"img/07_3.jpg",
-"img/07_4.jpg",
-"img/07_5.jpg"
-],
-"ml": "https://meli.la/2eXauJj",
-"shopee": ""
-},
-{
-"id": "08",
-"nome": "Colmeia Organizadora de Gaveta",
-"chamada": "Abriu a gaveta, achou na hora.",
-"resumo": "Cada peça no seu nicho e tudo à vista: camiseta, meia, cueca e calcinha. Serve na gaveta ou no guarda-roupa.",
-"itens": [
-"Nichos individuais para cada peça",
-"Para camisetas, meias e roupas íntimas",
-"Material resistente e fácil de limpar",
-"Gaveta ou guarda-roupa"
-],
-"video": "v/08.mp4",
-"poster": "img/08_poster.jpg",
-"fotos": [
-"img/08_1.jpg",
-"img/08_2.jpg",
-"img/08_3.jpg",
-"img/08_4.jpg",
-"img/08_5.jpg"
-],
-"ml": "https://meli.la/1t4XvN6",
-"shopee": ""
-},
-{
-"id": "09",
-"nome": "Cortador e Fatiador de Legumes 16 em 1",
-"chamada": "Corta, rala e fatia direto no recipiente.",
-"resumo": "Pica cebola, tomate, batata e cenoura em cubos, palitos ou rodelas, e tudo cai direto no recipiente. Agiliza o preparo do dia a dia e deixa a bancada limpa.",
-"itens": [
-"16 peças com lâminas diferentes",
-"Corta em cubos, palitos e fatias",
-"Recipiente coletor que já serve para guardar",
-"Fácil de lavar e de guardar"
-],
-"video": "v/09.mp4",
-"poster": "img/09_poster.jpg",
-"fotos": [
-"img/09_1.jpg",
-"img/09_2.jpg",
-"img/09_3.jpg"
-],
-"ml": "https://meli.la/1x5cKfD",
-"shopee": ""
-},
-{
-"id": "10",
-"nome": "Frigideira Cerâmica Antiaderente 24 cm",
-"chamada": "Nada gruda, nem sem óleo.",
-"resumo": "Revestimento cerâmico antiaderente que facilita do ovo à panqueca. Serve no fogão a gás, elétrico, cooktop e indução.",
-"itens": [
-"24 cm de diâmetro",
-"Antiaderente cerâmica",
-"Compatível com indução e fogão a gás",
-"Cabo ergonômico"
-],
-"video": "v/10.mp4",
-"poster": "img/10_poster.jpg",
-"fotos": [
-"img/10_1.jpg",
-"img/10_2.jpg",
-"img/10_3.jpg",
-"img/10_4.jpg"
-],
-"ml": "https://meli.la/1j6Jt4N",
-"shopee": ""
-},
-{
-"id": "11",
-"nome": "Kit 4 Organizadores de Geladeira 2 L",
-"chamada": "Geladeira arrumada e verdura durando mais.",
-"resumo": "Potes transparentes com cesto de drenagem e tampa com respiro: frutas e verduras ficam à vista e conservam melhor. Empilháveis, aproveitam cada espaço.",
-"itens": [
-"4 organizadores de 2 litros",
-"Cesto interno de drenagem",
-"Tampa com controle de ventilação",
-"Transparentes e empilháveis"
-],
-"video": "v/11.mp4",
-"poster": "img/11_poster.jpg",
-"fotos": [
-"img/11_1.jpg",
-"img/11_2.jpg",
-"img/11_3.jpg",
-"img/11_4.jpg",
-"img/11_5.jpg"
-],
-"ml": "https://meli.la/1oWdk9W",
-"shopee": ""
-},
-{
-"id": "12",
-"nome": "Dispenser de Detergente 3 em 1 em Inox",
-"chamada": "Detergente, esponja e utensílios num lugar só.",
-"resumo": "Aperta e sai o detergente na esponja, sem pegar o frasco. Tem suporte para a esponja e espaço para utensílios, deixando a pia organizada.",
-"itens": [
-"Dispenser de detergente de 300 ml",
-"Suporte para esponja",
-"Espaço para utensílios",
-"Acabamento em aço inox"
-],
-"video": "v/12.mp4",
-"poster": "img/12_poster.jpg",
-"fotos": [
-"img/12_1.jpg",
-"img/12_2.jpg",
-"img/12_3.jpg",
-"img/12_4.jpg",
-"img/12_5.jpg"
-],
-"ml": "https://meli.la/19g5Tg6",
-"shopee": ""
-},
-{
-"id": "13",
-"nome": "Mop Giratório Condor com Balde Inox 13 L",
-"chamada": "Limpeza do chão sem torcer pano com a mão.",
-"resumo": "Centrífuga em inox que seca o refil em segundos e balde de 13 litros. Cabo longo e refil de microfibra para limpar a casa toda com menos esforço.",
-"itens": [
-"Balde de 13 litros",
-"Centrífuga em aço inox",
-"Refil de microfibra",
-"Cabo longo de 1,4 m"
-],
-"video": "v/13.mp4",
-"poster": "img/13_poster.jpg",
-"fotos": [
-"img/13_1.jpg",
-"img/13_2.jpg",
-"img/13_3.jpg",
-"img/13_4.jpg",
-"img/13_5.jpg"
-],
-"ml": "https://meli.la/1Ded7rh",
-"shopee": ""
-},
-{
-"id": "14",
-"nome": "Kit 4 Luminárias LED com Sensor de Movimento",
-"chamada": "Acende sozinha quando você passa.",
-"resumo": "Luz automática para armário, escada, corredor e quarto. Sem fio e recarregável, instala em qualquer lugar sem obra.",
-"itens": [
-"4 luminárias no kit",
-"Sensor de movimento e presença",
-"Recarregável por USB, sem fio",
-"Ideal para armário, escada e corredor"
-],
-"video": "v/14.mp4",
-"poster": "img/14_poster.jpg",
-"fotos": [
-"img/14_1.jpg",
-"img/14_2.jpg",
-"img/14_3.jpg",
-"img/14_4.jpg",
-"img/14_5.jpg"
-],
-"ml": "https://meli.la/1RSp4nQ",
-"shopee": ""
-},
-{
-"id": "15",
-"nome": "Mini Seladora de Embalagens Vonder",
-"chamada": "Pacote aberto nunca mais murcha.",
-"resumo": "Passa a seladora na borda do pacote e ele fica fechado de novo. Mantém biscoito, café e salgadinho crocantes por mais tempo.",
-"itens": [
-"Sela pacotes plásticos",
-"Pequena e portátil",
-"Marca Vonder",
-"Ideal para salgadinhos, café e grãos"
-],
-"video": "v/15.mp4",
-"poster": "img/15_poster.jpg",
-"fotos": [
-"img/15_1.jpg",
-"img/15_2.jpg",
-"img/15_3.jpg",
-"img/15_4.jpg",
-"img/15_5.jpg"
-],
-"ml": "https://meli.la/12aaD8w",
-"shopee": ""
-},
-{
-"id": "16",
-"nome": "Mini Processador Elétrico de Alimentos",
-"chamada": "Alho, cebola e ervas picadinhos num toque.",
-"resumo": "Pica alho, cebola, temperos e legumes em segundos, sem chorar e sem cheiro na mão. Compacto, ocupa pouco espaço na bancada.",
-"itens": [
-"Pica alho, cebola, ervas e legumes",
-"Lâmina de aço inox",
-"Copo com tampa e marcação de medidas",
-"Compacto para a bancada"
-],
-"video": "v/16.mp4",
-"poster": "img/16_poster.jpg",
-"fotos": [
-"img/16_1.jpg",
-"img/16_2.jpg",
-"img/16_3.jpg",
-"img/16_4.jpg",
-"img/16_5.jpg"
-],
-"ml": "https://meli.la/2iLDDmD",
-"shopee": ""
-},
-{
-"id": "17",
-"nome": "Tapete Escorredor de Louça em Silicone 40x30",
-"chamada": "Louça secando sem molhar a bancada.",
-"resumo": "Tapete de silicone com sistema de drenagem que leva a água para a pia. Fácil de limpar e de guardar.",
-"itens": [
-"40 x 30 cm",
-"Silicone com drenagem para a pia",
-"Secagem rápida da louça",
-"Fácil de lavar"
-],
-"video": "v/17.mp4",
-"poster": "img/17_poster.jpg",
-"fotos": [
-"img/17_1.jpg",
-"img/17_2.jpg",
-"img/17_3.jpg",
-"img/17_4.jpg",
-"img/17_5.jpg"
-],
-"ml": "https://meli.la/11EwRea",
-"shopee": ""
-},
-{
-"id": "18",
-"nome": "Kit 50 Cabides de Veludo Antideslizantes",
-"chamada": "Roupa que não escorrega e guarda-roupa com mais espaço.",
-"resumo": "Cabides finos de veludo que seguram a roupa sem deixar cair e ocupam menos espaço no armário. Visual padronizado e organizado.",
-"itens": [
-"50 cabides",
-"Veludo antideslizante",
-"Modelo slim que economiza espaço",
-"Para camisa, blusa, calça e vestido"
-],
-"video": "v/18.mp4",
-"poster": "img/18_poster.jpg",
-"fotos": [
-"img/18_1.jpg",
-"img/18_2.jpg",
-"img/18_3.jpg",
-"img/18_4.jpg",
-"img/18_5.jpg"
-],
-"ml": "https://meli.la/1N7s89F",
-"shopee": ""
-},
-{
-"id": "19",
-"nome": "Garrafa Térmica Termolar Lúmina 1 L",
-"chamada": "Café quentinho o dia todo, é só apertar.",
-"resumo": "Garrafa térmica com bomba de pressão: aperta e serve, sem precisar inclinar. Corpo em inox e capacidade de 1 litro.",
-"itens": [
-"1 litro",
-"Bomba de pressão",
-"Corpo em aço inox",
-"Marca Termolar"
-],
-"video": "v/19.mp4",
-"poster": "img/19_poster.jpg",
-"fotos": [
-"img/19_1.jpg",
-"img/19_2.jpg",
-"img/19_3.jpg",
-"img/19_4.jpg"
-],
-"ml": "https://meli.la/1tDFEhx",
-"shopee": ""
-}
+ {
+  "id": "01",
+  "nome": "Kit 10 Potes de Vidro Herméticos 640 ml",
+  "chamada": "Chega de pote manchado e tampa que não fecha.",
+  "resumo": "Tampa com trava e vedação de silicone: não vaza nada. Vai do freezer direto pro forno e pro micro-ondas, e a marmita da semana fica resolvida.",
+  "itens": [
+   "10 potes de 640 ml cada",
+   "Tampa com 4 travas e anel de silicone",
+   "Vidro borossilicato: freezer, forno e micro-ondas",
+   "Não pega cheiro nem mancha como o plástico"
+  ],
+  "video": "v/01.mp4",
+  "poster": "img/01_poster.jpg",
+  "fotos": [
+   "img/01_1.jpg",
+   "img/01_3.jpg",
+   "img/01_4.jpg",
+   "img/01_5.jpg",
+   "img/01_2.jpg"
+  ],
+  "ml": "https://meli.la/2nf4PtS",
+  "shopee": ""
+ },
+ {
+  "id": "02",
+  "nome": "Lixeira Inteligente com Sensor 16 L",
+  "chamada": "Passou a mão, ela abre sozinha.",
+  "resumo": "Sem encostar e sem pedal: muito mais higiene na cozinha, no banheiro ou no escritório. Bateria recarregável e fecha sozinha depois de alguns segundos.",
+  "itens": [
+   "Abre com sensor de aproximação",
+   "3 jeitos de abrir: sensor, toque ou botão",
+   "16 litros",
+   "Bateria recarregável por cabo USB-C"
+  ],
+  "video": "v/02.mp4",
+  "poster": "img/02_poster.jpg",
+  "fotos": [
+   "img/02_2.jpg",
+   "img/02_1.jpg",
+   "img/02_3.jpg",
+   "img/02_4.jpg",
+   "img/02_5.jpg"
+  ],
+  "ml": "https://meli.la/1bNw49b",
+  "shopee": ""
+ },
+ {
+  "id": "03",
+  "nome": "Mini Mixer Elétrico 2 em 1 Recarregável",
+  "chamada": "Café cremoso e vitamina batida em segundos.",
+  "resumo": "Uma haste faz espuma no café e no leite, a outra bate vitamina, ovo e shake. Recarrega no USB, sem pilha, e cabe na gaveta ou na bolsa.",
+  "itens": [
+   "2 hastes: espumador e batedor",
+   "3 velocidades",
+   "Recarregável por USB, sem pilha",
+   "Pequeno: cabe na gaveta e na bolsa"
+  ],
+  "video": "v/03.mp4",
+  "poster": "img/03_poster.jpg",
+  "fotos": [
+   "img/03_1.jpg",
+   "img/03_2.jpg",
+   "img/03_3.jpg",
+   "img/03_4.jpg",
+   "img/03_5.jpg"
+  ],
+  "ml": "https://meli.la/1DWcZ6B",
+  "shopee": ""
+ },
+ {
+  "id": "04",
+  "nome": "Kit 12 Utensílios de Silicone com Cabo de Madeira",
+  "chamada": "Sua panela antiaderente agradece.",
+  "resumo": "Concha, espátula, pegador e tudo o que a cozinha pede, com um balde para deixar organizado na bancada. Não risca a panela e lava fácil.",
+  "itens": [
+   "12 utensílios + balde organizador",
+   "Silicone que aguenta até 230 °C",
+   "Não risca panela antiaderente",
+   "Cabo de madeira, fácil de lavar"
+  ],
+  "video": "v/04.mp4",
+  "poster": "img/04_poster.jpg",
+  "fotos": [
+   "img/04_1.jpg",
+   "img/04_2.jpg",
+   "img/04_3.jpg",
+   "img/04_4.jpg",
+   "img/04_5.jpg"
+  ],
+  "ml": "https://meli.la/1BxJz6y",
+  "shopee": ""
+ },
+ {
+  "id": "05",
+  "nome": "Porta-Temperos Giratório com 9 Potes de Vidro",
+  "chamada": "Acabou a bagunça dos temperos.",
+  "resumo": "Gira e pega o tempero na hora. Os potes de vidro têm tampa com regulagem, e a bancada fica organizada e bonita.",
+  "itens": [
+   "9 potes de vidro",
+   "Base giratória",
+   "Tampa com 3 níveis de regulagem",
+   "Deixa a bancada organizada"
+  ],
+  "video": "v/05.mp4",
+  "poster": "img/05_poster.jpg",
+  "fotos": [
+   "img/05_1.jpg",
+   "img/05_2.jpg",
+   "img/05_3.jpg",
+   "img/05_4.jpg",
+   "img/05_5.jpg"
+  ],
+  "ml": "https://meli.la/1FJ25zc",
+  "shopee": ""
+ },
+ {
+  "id": "06",
+  "nome": "Escorredor de Louça 2 Andares em Aço",
+  "chamada": "Cabe muito mais louça no mesmo espaço.",
+  "resumo": "Dois andares para prato, copo e talher, com lugar para a tábua de corte. A água escorre direto para a pia pela bica giratória.",
+  "itens": [
+   "2 andares em aço",
+   "Porta-talheres e suporte para tábua",
+   "Bica giratória que escorre para a pia",
+   "Ganha espaço na bancada"
+  ],
+  "video": "v/06.mp4",
+  "poster": "img/06_poster.jpg",
+  "fotos": [
+   "img/06_1.jpg",
+   "img/06_2.jpg",
+   "img/06_3.jpg",
+   "img/06_4.jpg",
+   "img/06_5.jpg"
+  ],
+  "ml": "https://meli.la/2Q8CMvz",
+  "shopee": ""
+ },
+ {
+  "id": "07",
+  "nome": "Kit 10 Sacos a Vácuo com Bomba Manual",
+  "chamada": "Roupa de cama e casaco ocupando muito menos espaço.",
+  "resumo": "Coloca a roupa, fecha o zíper e tira o ar com a bomba: o volume diminui na hora. Ótimo para edredom, casaco e mala de viagem.",
+  "itens": [
+   "10 sacos + bomba manual",
+   "Reduz o volume das roupas",
+   "Protege contra mofo, poeira e umidade",
+   "Ideal para guarda-roupa e viagem"
+  ],
+  "video": "v/07.mp4",
+  "poster": "img/07_poster.jpg",
+  "fotos": [
+   "img/07_1.jpg",
+   "img/07_2.jpg",
+   "img/07_3.jpg",
+   "img/07_4.jpg",
+   "img/07_5.jpg"
+  ],
+  "ml": "https://meli.la/2eXauJj",
+  "shopee": ""
+ },
+ {
+  "id": "08",
+  "nome": "Colmeia Organizadora de Gaveta",
+  "chamada": "Abriu a gaveta, achou na hora.",
+  "resumo": "Cada peça no seu nicho e tudo à vista: camiseta, meia, cueca e calcinha. Serve na gaveta ou no guarda-roupa.",
+  "itens": [
+   "Nichos individuais para cada peça",
+   "Para camisetas, meias e roupas íntimas",
+   "Material resistente e fácil de limpar",
+   "Gaveta ou guarda-roupa"
+  ],
+  "video": "v/08.mp4",
+  "poster": "img/08_poster.jpg",
+  "fotos": [
+   "img/08_1.jpg",
+   "img/08_2.jpg",
+   "img/08_3.jpg",
+   "img/08_4.jpg",
+   "img/08_5.jpg"
+  ],
+  "ml": "https://meli.la/1t4XvN6",
+  "shopee": ""
+ },
+ {
+  "id": "09",
+  "nome": "Cortador e Fatiador de Legumes 16 em 1",
+  "chamada": "Corta, rala e fatia direto no recipiente.",
+  "resumo": "Pica cebola, tomate, batata e cenoura em cubos, palitos ou rodelas, e tudo cai direto no recipiente. Agiliza o preparo do dia a dia e deixa a bancada limpa.",
+  "itens": [
+   "16 peças com lâminas diferentes",
+   "Corta em cubos, palitos e fatias",
+   "Recipiente coletor que já serve para guardar",
+   "Fácil de lavar e de guardar"
+  ],
+  "video": "v/09.mp4",
+  "poster": "img/09_poster.jpg",
+  "fotos": [
+   "img/09_1.jpg",
+   "img/09_2.jpg",
+   "img/09_3.jpg"
+  ],
+  "ml": "https://meli.la/1x5cKfD",
+  "shopee": ""
+ },
+ {
+  "id": "10",
+  "nome": "Frigideira Cerâmica Antiaderente 24 cm",
+  "chamada": "Nada gruda, nem sem óleo.",
+  "resumo": "Revestimento cerâmico antiaderente que facilita do ovo à panqueca. Serve no fogão a gás, elétrico, cooktop e indução.",
+  "itens": [
+   "24 cm de diâmetro",
+   "Antiaderente cerâmica",
+   "Compatível com indução e fogão a gás",
+   "Cabo ergonômico"
+  ],
+  "video": "v/10.mp4",
+  "poster": "img/10_poster.jpg",
+  "fotos": [
+   "img/10_1.jpg",
+   "img/10_2.jpg",
+   "img/10_3.jpg",
+   "img/10_4.jpg"
+  ],
+  "ml": "https://meli.la/1j6Jt4N",
+  "shopee": ""
+ },
+ {
+  "id": "11",
+  "nome": "Kit 4 Organizadores de Geladeira 2 L",
+  "chamada": "Geladeira arrumada e verdura durando mais.",
+  "resumo": "Potes transparentes com cesto de drenagem e tampa com respiro: frutas e verduras ficam à vista e conservam melhor. Empilháveis, aproveitam cada espaço.",
+  "itens": [
+   "4 organizadores de 2 litros",
+   "Cesto interno de drenagem",
+   "Tampa com controle de ventilação",
+   "Transparentes e empilháveis"
+  ],
+  "video": "v/11.mp4",
+  "poster": "img/11_poster.jpg",
+  "fotos": [
+   "img/11_1.jpg",
+   "img/11_2.jpg",
+   "img/11_3.jpg",
+   "img/11_4.jpg",
+   "img/11_5.jpg"
+  ],
+  "ml": "https://meli.la/1oWdk9W",
+  "shopee": ""
+ },
+ {
+  "id": "12",
+  "nome": "Dispenser de Detergente 3 em 1 em Inox",
+  "chamada": "Detergente, esponja e utensílios num lugar só.",
+  "resumo": "Aperta e sai o detergente na esponja, sem pegar o frasco. Tem suporte para a esponja e espaço para utensílios, deixando a pia organizada.",
+  "itens": [
+   "Dispenser de detergente de 300 ml",
+   "Suporte para esponja",
+   "Espaço para utensílios",
+   "Acabamento em aço inox"
+  ],
+  "video": "v/12.mp4",
+  "poster": "img/12_poster.jpg",
+  "fotos": [
+   "img/12_1.jpg",
+   "img/12_2.jpg",
+   "img/12_3.jpg",
+   "img/12_4.jpg",
+   "img/12_5.jpg"
+  ],
+  "ml": "https://meli.la/19g5Tg6",
+  "shopee": ""
+ },
+ {
+  "id": "13",
+  "nome": "Mop Giratório Condor com Balde Inox 13 L",
+  "chamada": "Limpeza do chão sem torcer pano com a mão.",
+  "resumo": "Centrífuga em inox que seca o refil em segundos e balde de 13 litros. Cabo longo e refil de microfibra para limpar a casa toda com menos esforço.",
+  "itens": [
+   "Balde de 13 litros",
+   "Centrífuga em aço inox",
+   "Refil de microfibra",
+   "Cabo longo de 1,4 m"
+  ],
+  "video": "v/13.mp4",
+  "poster": "img/13_poster.jpg",
+  "fotos": [
+   "img/13_1.jpg",
+   "img/13_2.jpg",
+   "img/13_3.jpg",
+   "img/13_4.jpg",
+   "img/13_5.jpg"
+  ],
+  "ml": "https://meli.la/1Ded7rh",
+  "shopee": ""
+ },
+ {
+  "id": "14",
+  "nome": "Kit 4 Luminárias LED com Sensor de Movimento",
+  "chamada": "Acende sozinha quando você passa.",
+  "resumo": "Luz automática para armário, escada, corredor e quarto. Sem fio e recarregável, instala em qualquer lugar sem obra.",
+  "itens": [
+   "4 luminárias no kit",
+   "Sensor de movimento e presença",
+   "Recarregável por USB, sem fio",
+   "Ideal para armário, escada e corredor"
+  ],
+  "video": "v/14.mp4",
+  "poster": "img/14_poster.jpg",
+  "fotos": [
+   "img/14_1.jpg",
+   "img/14_2.jpg",
+   "img/14_3.jpg",
+   "img/14_4.jpg",
+   "img/14_5.jpg"
+  ],
+  "ml": "https://meli.la/1RSp4nQ",
+  "shopee": ""
+ },
+ {
+  "id": "15",
+  "nome": "Mini Seladora de Embalagens Vonder",
+  "chamada": "Pacote aberto nunca mais murcha.",
+  "resumo": "Passa a seladora na borda do pacote e ele fica fechado de novo. Mantém biscoito, café e salgadinho crocantes por mais tempo.",
+  "itens": [
+   "Sela pacotes plásticos",
+   "Pequena e portátil",
+   "Marca Vonder",
+   "Ideal para salgadinhos, café e grãos"
+  ],
+  "video": "v/15.mp4",
+  "poster": "img/15_poster.jpg",
+  "fotos": [
+   "img/15_1.jpg",
+   "img/15_2.jpg",
+   "img/15_3.jpg",
+   "img/15_4.jpg",
+   "img/15_5.jpg"
+  ],
+  "ml": "https://meli.la/12aaD8w",
+  "shopee": ""
+ },
+ {
+  "id": "16",
+  "nome": "Mini Processador Elétrico de Alimentos",
+  "chamada": "Alho, cebola e ervas picadinhos num toque.",
+  "resumo": "Pica alho, cebola, temperos e legumes em segundos, sem chorar e sem cheiro na mão. Compacto, ocupa pouco espaço na bancada.",
+  "itens": [
+   "Pica alho, cebola, ervas e legumes",
+   "Lâmina de aço inox",
+   "Copo com tampa e marcação de medidas",
+   "Compacto para a bancada"
+  ],
+  "video": "v/16.mp4",
+  "poster": "img/16_poster.jpg",
+  "fotos": [
+   "img/16_1.jpg",
+   "img/16_2.jpg",
+   "img/16_3.jpg",
+   "img/16_4.jpg",
+   "img/16_5.jpg"
+  ],
+  "ml": "https://meli.la/2iLDDmD",
+  "shopee": ""
+ },
+ {
+  "id": "17",
+  "nome": "Tapete Escorredor de Louça em Silicone 40x30",
+  "chamada": "Louça secando sem molhar a bancada.",
+  "resumo": "Tapete de silicone com sistema de drenagem que leva a água para a pia. Fácil de limpar e de guardar.",
+  "itens": [
+   "40 x 30 cm",
+   "Silicone com drenagem para a pia",
+   "Secagem rápida da louça",
+   "Fácil de lavar"
+  ],
+  "video": "v/17.mp4",
+  "poster": "img/17_poster.jpg",
+  "fotos": [
+   "img/17_1.jpg",
+   "img/17_2.jpg",
+   "img/17_3.jpg",
+   "img/17_4.jpg",
+   "img/17_5.jpg"
+  ],
+  "ml": "https://meli.la/11EwRea",
+  "shopee": ""
+ },
+ {
+  "id": "18",
+  "nome": "Kit 50 Cabides de Veludo Antideslizantes",
+  "chamada": "Roupa que não escorrega e guarda-roupa com mais espaço.",
+  "resumo": "Cabides finos de veludo que seguram a roupa sem deixar cair e ocupam menos espaço no armário. Visual padronizado e organizado.",
+  "itens": [
+   "50 cabides",
+   "Veludo antideslizante",
+   "Modelo slim que economiza espaço",
+   "Para camisa, blusa, calça e vestido"
+  ],
+  "video": "v/18.mp4",
+  "poster": "img/18_poster.jpg",
+  "fotos": [
+   "img/18_1.jpg",
+   "img/18_2.jpg",
+   "img/18_3.jpg",
+   "img/18_4.jpg",
+   "img/18_5.jpg"
+  ],
+  "ml": "https://meli.la/1N7s89F",
+  "shopee": ""
+ },
+ {
+  "id": "19",
+  "nome": "Garrafa Térmica Termolar Lúmina 1 L",
+  "chamada": "Café quentinho o dia todo, é só apertar.",
+  "resumo": "Garrafa térmica com bomba de pressão: aperta e serve, sem precisar inclinar. Corpo em inox e capacidade de 1 litro.",
+  "itens": [
+   "1 litro",
+   "Bomba de pressão",
+   "Corpo em aço inox",
+   "Marca Termolar"
+  ],
+  "video": "v/19.mp4",
+  "poster": "img/19_poster.jpg",
+  "fotos": [
+   "img/19_1.jpg",
+   "img/19_2.jpg",
+   "img/19_3.jpg",
+   "img/19_4.jpg"
+  ],
+  "ml": "https://meli.la/1tDFEhx",
+  "shopee": ""
+ },
+ {
+  "id": "20",
+  "nome": "Bico Articulado para Torneira de Tanque",
+  "chamada": "Água saindo certinha, sem espirrar no tanque.",
+  "resumo": "Bico adaptador articulado que rosqueia na torneira de tanque: prolonga a saída, tem arejador para a água sair sem espirrar e vira para o lado que você precisar. Serve em torneira de tanque (rosca de 3/4\").",
+  "itens": [
+   "Articulado, vira para o lado que precisar",
+   "Arejador: a água sai sem espirrar",
+   "Deixa a torneira mais comprida",
+   "Para torneira de tanque (rosca 3/4\")"
+  ],
+  "video": "v/20.mp4",
+  "poster": "img/20_poster.jpg",
+  "fotos": [
+   "img/20_1.jpg",
+   "img/20_2.jpg",
+   "img/20_3.jpg",
+   "img/20_4.jpg"
+  ],
+  "ml": "https://meli.la/2kU8CQe",
+  "shopee": ""
+ }
 ]
