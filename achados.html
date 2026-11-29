@@ -56,7 +56,6 @@ body{margin:0 auto;max-width:520px;min-height:100vh;background:var(--bg);color:v
   <p class="erro" id="erro"></p>
 </section>
 <main class="grade" id="grade"><p class="vazio">Carregando os achados…</p></main>
-<p style="text-align:center;color:var(--mute);font-size:12px;margin:0 14px 10px">Preço e condições sujeitos a alterações.</p>
 <a class="grupo" href="/grupo">ENTRAR NO GRUPO DO WHATSAPP<small>Uma oferta nova todo dia, de graça</small></a>
 <script>
 const pad=n=>String(parseInt(n,10)).padStart(2,'0');
@@ -68,7 +67,7 @@ fetch('/produtos.json?'+Date.now()).then(r=>r.json()).then(d=>{
     const a=document.createElement('a');a.className='q';a.href='/'+p.id;a.id='p'+p.id;
     const foto=(p.fotos&&p.fotos[0])||p.poster;
     const sp=!p.ml&&p.shopee;
-    a.innerHTML=`<img loading="lazy" src="/${foto}" alt=""><span class="n">${parseInt(p.id,10)}</span><span class="loja${sp?' sp':''}">${sp?'SHOPEE':'ML'}</span><span class="nome"></span>${p.preco?`<span class="pr">R$ ${p.preco}</span>`:''}`;
+    a.innerHTML=`<img loading="lazy" src="/${foto}" alt=""><span class="n">${parseInt(p.id,10)}</span><span class="loja${sp?' sp':''}">${sp?'SHOPEE':'ML'}</span><span class="nome"></span>`;
     a.querySelector('.nome').textContent=p.nome;
     g.appendChild(a);
   }
