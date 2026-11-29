@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados do vídeo • Oferta do Corredor</title>
+<meta name="description" content="Viu no vídeo? Toque no número do produto e compre com desconto.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oferta do Corredor">
+<meta property="og:title" content="Achados do vídeo • Oferta do Corredor">
+<meta property="og:description" content="Viu no vídeo? Toque no número do produto e compre com desconto.">
+<meta property="og:image" content="https://ofertadocorredor.com.br/img/logo.jpg">
+<meta property="og:url" content="https://ofertadocorredor.com.br/achados">
+<link rel="icon" href="/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sol:#ffd600;--red:#e2081a;--red2:#a3000c;--bg:light-dark(#fff,#151311);--ink:light-dark(#1d1a17,#f5f1ea);--mute:light-dark(#6b645c,#b5ada3);--card:light-dark(#f6f3ee,#231f1b);--line:light-dark(#e8e2d8,#34302a)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--sol)}
+body{margin:0 auto;max-width:520px;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 10px 40px rgba(0,0,0,.12)}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--red);color:#fff}
+.top img{width:40px;height:40px;border-radius:50%;background:var(--sol)}
+.top b{font:24px/1 Anton,Impact,sans-serif;letter-spacing:.5px}
+.hero{background:var(--sol);color:#1d1a17;padding:16px 14px 14px}
+.hero h1{font:30px/1.05 Anton,Impact,sans-serif;margin:0 0 4px;letter-spacing:.3px}
+.hero p{margin:0 0 12px;font-weight:600}
+.busca{display:flex;gap:8px}
+.busca input{flex:1;height:52px;border-radius:12px;border:2px solid #1d1a17;background:#fff;color:#1d1a17;font:22px Anton,Impact,sans-serif;letter-spacing:1px;padding:0 14px;text-align:center}
+.busca button{border:0;border-radius:12px;background:var(--red);color:#fff;font:20px Anton,Impact,sans-serif;padding:0 18px;cursor:pointer;box-shadow:0 3px 0 var(--red2)}
+.erro{color:var(--red2);font-weight:800;margin:8px 0 0;min-height:1.2em;font-size:15px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 10px}
+.q{position:relative;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.q img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#fff}
+.q .n{position:absolute;left:5px;top:5px;background:var(--red);color:#fff;font:22px/1 Anton,Impact,sans-serif;padding:5px 7px 4px;border-radius:7px;box-shadow:0 2px 0 var(--red2)}
+.q .loja{position:absolute;right:5px;top:5px;font:800 10px/1 Archivo,sans-serif;padding:4px 5px;border-radius:5px;background:var(--sol);color:#1d1a17}
+.q .loja.sp{background:#ee4d2d;color:#fff}
+.q .nome{font-weight:800;font-size:12.5px;line-height:1.2;margin:6px 6px 8px;max-height:3.6em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.q:active{transform:scale(.97)}
+.q.achou{outline:4px solid var(--red);outline-offset:2px}
+.grupo{display:block;margin:6px 14px 26px;text-align:center;text-decoration:none;background:#25d366;color:#fff;font:22px/1 Anton,Impact,sans-serif;letter-spacing:.5px;padding:18px 12px;border-radius:14px;box-shadow:0 4px 0 #128c3e}
+.grupo small{display:block;font:600 14px Archivo,sans-serif;margin-top:6px;letter-spacing:0}
+.vazio{grid-column:1/-1;text-align:center;color:var(--mute);padding:30px 0}
+</style>
+</head>
+<body>
+<header class="top"><img src="/img/logo.jpg" alt=""><b>OFERTA DO CORREDOR</b></header>
+<section class="hero">
+  <h1>VIU NO VÍDEO? TOQUE NO NÚMERO!</h1>
+  <p>Os mais novos estão primeiro.</p>
+  <form class="busca" id="busca">
+    <input id="num" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="Nº do vídeo" aria-label="Número do produto">
+    <button type="submit">ABRIR</button>
+  </form>
+  <p class="erro" id="erro"></p>
+</section>
+<main class="grade" id="grade"><p class="vazio">Carregando os achados…</p></main>
+<a class="grupo" href="/grupo">ENTRAR NO GRUPO DO WHATSAPP<small>Uma oferta nova todo dia, de graça</small></a>
+<script>
+const pad=n=>String(parseInt(n,10)).padStart(2,'0');
+let lista=[];
+fetch('/produtos.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  lista=d.slice().sort((a,b)=>parseInt(b.id,10)-parseInt(a.id,10));
+  const g=document.getElementById('grade');g.innerHTML='';
+  for(const p of lista){
+    const a=document.createElement('a');a.className='q';a.href='/'+p.id;a.id='p'+p.id;
+    const foto=(p.fotos&&p.fotos[0])||p.poster;
+    const sp=!p.ml&&p.shopee;
+    a.innerHTML=`<img loading="lazy" src="/${foto}" alt=""><span class="n">${parseInt(p.id,10)}</span><span class="loja${sp?' sp':''}">${sp?'SHOPEE':'ML'}</span><span class="nome"></span>`;
+    a.querySelector('.nome').textContent=p.nome;
+    g.appendChild(a);
+  }
+}).catch(()=>{document.getElementById('grade').innerHTML='<p class="vazio">Não carregou. Puxe a tela para atualizar.</p>'});
+document.getElementById('busca').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=document.getElementById('num').value.trim(),erro=document.getElementById('erro');
+  if(!v){erro.textContent='Digite o número que apareceu no vídeo.';return}
+  const p=lista.find(x=>parseInt(x.id,10)===parseInt(v,10));
+  if(p){location.href='/'+p.id}else{erro.textContent='Não achei o nº '+v+'. Confira no vídeo ou procure aqui embaixo.'}
+});
+</script>
+</body>
+</html>
