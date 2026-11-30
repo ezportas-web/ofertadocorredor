@@ -538,5 +538,30 @@
   "preco": "10,88",
   "parcelas": "",
   "preco_data": "30/11/2026"
+ },
+ {
+  "id": "22",
+  "nome": "Mini Astronauta Projetor de Estrelas e Galáxia",
+  "chamada": "Estrelas e nebulosa colorida no seu quarto.",
+  "resumo": "Luminária noturna em forma de astronauta que projeta estrelas e uma nebulosa colorida na parede e no teto. Pelo controle remoto você ajusta o brilho e a velocidade, e a cabeça gira para apontar a projeção para onde quiser. Liga no cabo USB.",
+  "itens": [
+   "Projeta estrelas e nebulosa colorida",
+   "Controle remoto: brilho e velocidade",
+   "Cabeça giratória para direcionar a luz",
+   "Liga no cabo USB"
+  ],
+  "video": "v/22.mp4",
+  "poster": "img/22_poster.jpg",
+  "fotos": [
+   "img/22_1.jpg",
+   "img/22_2.jpg",
+   "img/22_3.jpg",
+   "img/22_4.jpg"
+  ],
+  "ml": "https://meli.la/2uMZVaW",
+  "shopee": "",
+  "preco": "40,20",
+  "parcelas": "",
+  "preco_data": "30/11/2026"
  }
 ]
