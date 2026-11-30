@@ -513,5 +513,30 @@
   "preco": "39,73",
   "parcelas": "",
   "preco_data": "29/11/2026"
+ },
+ {
+  "id": "21",
+  "nome": "Escova a Vapor 3 em 1 para Cães e Gatos",
+  "chamada": "O pelo solto fica na escova, não no sofá.",
+  "resumo": "Escova com reservatório de água: aperta o botão e ela solta uma névoa leve que ajuda a soltar os pelos mortos e embolados enquanto você escova. Autolimpante e com pontas arredondadas que não arranham a pele. Recarregável.",
+  "itens": [
+   "Névoa que ajuda a soltar os pelos embolados",
+   "Autolimpante: fácil tirar o pelo da escova",
+   "Pontas arredondadas que não arranham a pele",
+   "Recarregável"
+  ],
+  "video": "v/21.mp4",
+  "poster": "img/21_poster.jpg",
+  "fotos": [
+   "img/21_1.jpg",
+   "img/21_2.jpg",
+   "img/21_3.jpg",
+   "img/21_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/60TXoPiOpZ",
+  "preco": "",
+  "parcelas": "",
+  "preco_data": ""
  }
 ]
