@@ -588,5 +588,30 @@
   "preco": "34,99",
   "parcelas": "ou 6x de R$ 6,53 no cartão",
   "preco_data": "30/11/2026"
+ },
+ {
+  "id": "24",
+  "nome": "Moedor Elétrico Recarregável para Sal e Pimenta",
+  "chamada": "Um toque e o tempero sai moído na hora.",
+  "resumo": "Moedor elétrico em aço inox para pimenta-do-reino, sal grosso e outros temperos secos (um tipo por vez). É só apertar o botão e ele mói sozinho, com uma mão só, deixando a outra livre para cozinhar. Tem 5 níveis de moagem, do fino ao grosso, e bateria recarregável pelo USB-C, sem pilha.",
+  "itens": [
+   "Mói com um toque no botão, com uma mão só",
+   "5 níveis de moagem, do fino ao grosso",
+   "Corpo em aço inox",
+   "Recarregável pelo USB-C, sem pilha"
+  ],
+  "video": "v/24.mp4",
+  "poster": "img/24_poster.jpg",
+  "fotos": [
+   "img/24_1.jpg",
+   "img/24_2.jpg",
+   "img/24_3.jpg",
+   "img/24_4.jpg"
+  ],
+  "ml": "https://meli.la/2J52Ctq",
+  "shopee": "",
+  "preco": "40,73",
+  "parcelas": "",
+  "preco_data": "30/11/2026"
  }
 ]
