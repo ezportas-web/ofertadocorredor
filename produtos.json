@@ -563,5 +563,30 @@
   "preco": "40,20",
   "parcelas": "",
   "preco_data": "30/11/2026"
+ },
+ {
+  "id": "23",
+  "nome": "Luminária LED 60 cm com Sensor de Movimento e 3 Tons de Luz",
+  "chamada": "Chegou perto, a luz acende sozinha.",
+  "resumo": "Barra de LED de 60 cm para embaixo do armário, prateleira ou corredor. O sensor de movimento acende a luz quando você chega e ela apaga sozinha depois de uns segundos. Tem 3 tons de luz (branca, natural e quente), bateria recarregável pelo USB e fixação magnética: vem com chapinhas adesivas, sem precisar furar a parede.",
+  "itens": [
+   "Sensor de movimento: acende sozinha",
+   "3 tons de luz: branca, natural e quente",
+   "Recarregável pelo USB, sem fio",
+   "Fixa com ímã e chapa adesiva, sem furar"
+  ],
+  "video": "v/23.mp4",
+  "poster": "img/23_poster.jpg",
+  "fotos": [
+   "img/23_1.jpg",
+   "img/23_2.jpg",
+   "img/23_3.jpg",
+   "img/23_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/5LDr1Efjoe",
+  "preco": "34,99",
+  "parcelas": "ou 6x de R$ 6,53 no cartão",
+  "preco_data": "30/11/2026"
  }
 ]
