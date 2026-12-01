@@ -663,5 +663,29 @@
   "preco": "29,31",
   "parcelas": "",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "27",
+  "nome": "Garrafa Térmica 500 ml com Display de Temperatura",
+  "chamada": "Olha na tampa se tá quente ou gelado antes de dar o gole.",
+  "resumo": "Garrafa térmica de aço inox 304 com 500 ml e display de LED na tampa que mostra a temperatura da bebida. Mantém bebidas quentes ou frias por horas e é à prova de vazamento. Boa para levar café, chá ou água gelada para o trabalho, a faculdade ou a academia, e dá um bom presente de amigo secreto.",
+  "itens": [
+   "Display de LED na tampa que mostra a temperatura",
+   "Aço inox 304: mantém quente ou frio por horas",
+   "500 ml, à prova de vazamento"
+  ],
+  "video": "v/27.mp4",
+  "poster": "img/27_poster.jpg",
+  "fotos": [
+   "img/27_1.jpg",
+   "img/27_2.jpg",
+   "img/27_3.jpg",
+   "img/27_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/9AQZaKd8Fi",
+  "preco": "29,00",
+  "parcelas": "ou 5x de R$ 6,44 no cartão",
+  "preco_data": "01/12/2026"
  }
 ]
