@@ -687,5 +687,30 @@
   "preco": "29,00",
   "parcelas": "ou 5x de R$ 6,44 no cartão",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "28",
+  "nome": "Dispenser de Sabonete em Espuma Automático com Sensor 350 ml",
+  "chamada": "Aproxima a mão e a espuma sai sozinha.",
+  "resumo": "Saboneteira automática que libera sabonete em espuma quando você aproxima a mão do bico, sem precisar apertar nada. Tem reservatório de 350 ml com visor para ver o nível, 4 níveis de quantidade de espuma e bateria de lítio recarregável. Fica sobre a bancada da pia do banheiro, do lavabo ou da cozinha.",
+  "itens": [
+   "Sensor: aproxima a mão e a espuma sai sozinha",
+   "4 níveis de quantidade de espuma",
+   "Reservatório de 350 ml com visor",
+   "Bateria recarregável, sem pilha"
+  ],
+  "video": "v/28.mp4",
+  "poster": "img/28_poster.jpg",
+  "fotos": [
+   "img/28_1.jpg",
+   "img/28_2.jpg",
+   "img/28_3.jpg",
+   "img/28_4.jpg"
+  ],
+  "ml": "https://meli.la/2LWk7D2",
+  "shopee": "",
+  "preco": "51,99",
+  "parcelas": "",
+  "preco_data": "01/12/2026"
  }
 ]
