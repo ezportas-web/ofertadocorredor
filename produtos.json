@@ -613,5 +613,30 @@
   "preco": "40,73",
   "parcelas": "",
   "preco_data": "30/11/2026"
+ },
+ {
+  "id": "25",
+  "nome": "Luminária Solar de Parede com Sensor de Movimento",
+  "chamada": "Escureceu e você chegou, a luz acende sozinha.",
+  "resumo": "Luminária solar para parede com 108 LEDs COB de luz branca. Durante o dia o painel solar carrega a bateria e, à noite, o sensor de movimento acende a luz quando alguém passa (alcance de até 4 m). Tem 3 modos de iluminação, é resistente à água (IP65) e não precisa de fio nem de tomada: é só fixar na parede do quintal, garagem, jardim ou entrada.",
+  "itens": [
+   "Carrega com energia solar, sem fio e sem tomada",
+   "Sensor de movimento: acende sozinha quando alguém passa",
+   "3 modos de luz",
+   "Resistente à chuva (IP65)"
+  ],
+  "video": "v/25.mp4",
+  "poster": "img/25_poster.jpg",
+  "fotos": [
+   "img/25_1.jpg",
+   "img/25_2.jpg",
+   "img/25_3.jpg",
+   "img/25_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/AKcWyR4hU6",
+  "preco": "26,72",
+  "parcelas": "ou 5x de R$ 5,93 no cartão",
+  "preco_data": "30/11/2026"
  }
 ]
