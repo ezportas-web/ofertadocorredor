@@ -712,5 +712,30 @@
   "preco": "51,99",
   "parcelas": "",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "29",
+  "nome": "Umidificador Efeito Chama com Difusor e Luz LED",
+  "chamada": "Parece uma lareirinha em cima da mesa, só que é névoa.",
+  "resumo": "Umidificador e difusor de aromas com efeito de chama: a névoa sai iluminada e parece fogo de verdade, mas é fria e dá até para passar a mão. Tem luz em 7 cores, tanque de 180 ml, aceita óleo essencial para perfumar o ambiente e liga no cabo USB. Desliga sozinho quando a água acaba. Fica bonito no quarto, na sala ou na mesa do escritório, e é uma boa ideia de presente de amigo secreto.",
+  "itens": [
+   "Névoa com efeito de chama em 7 cores",
+   "Aceita óleo essencial para perfumar o ambiente",
+   "Tanque de 180 ml, liga no cabo USB",
+   "Desliga sozinho quando a água acaba"
+  ],
+  "video": "v/29.mp4",
+  "poster": "img/29_poster.jpg",
+  "fotos": [
+   "img/29_1.jpg",
+   "img/29_2.jpg",
+   "img/29_3.jpg",
+   "img/29_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/AKcamCZQ4r",
+  "preco": "29,99",
+  "parcelas": "",
+  "preco_data": "01/12/2026"
  }
 ]
