@@ -737,5 +737,30 @@
   "preco": "29,99",
   "parcelas": "",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "30",
+  "nome": "Escova Elétrica de Limpeza 12 em 1 Giratória Recarregável",
+  "chamada": "Ela gira sozinha e você não faz força.",
+  "resumo": "Escova de limpeza elétrica que gira sozinha para esfregar rejunte, box, azulejo, piso e pia sem esforço. Vem com 12 acessórios para cada tipo de sujeira, tem cabo longo regulável para alcançar o chão e o alto da parede sem se abaixar e é recarregável por cabo USB.",
+  "itens": [
+   "Gira sozinha: esfrega sem você fazer força",
+   "12 acessórios para cada tipo de limpeza",
+   "Cabo longo regulável: chão e alto da parede",
+   "Recarregável, sem fio"
+  ],
+  "video": "v/30.mp4",
+  "poster": "img/30_poster.jpg",
+  "fotos": [
+   "img/30_1.jpg",
+   "img/30_2.jpg",
+   "img/30_3.jpg",
+   "img/30_4.jpg"
+  ],
+  "ml": "https://meli.la/1zapQRV",
+  "shopee": "",
+  "preco": "69,54",
+  "parcelas": "ou 18x de R$ 4,68 no cartão Mercado Pago",
+  "preco_data": "01/12/2026"
  }
 ]
