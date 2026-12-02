@@ -836,5 +836,53 @@
   "preco": "23,99",
   "parcelas": "",
   "preco_data": "02/12/2026"
+ },
+ {
+  "id": "34",
+  "nome": "Termômetro Digital Espeto Culinário -50 °C a 300 °C",
+  "chamada": "Espeta e vê a temperatura: carne no ponto certo, sem chute.",
+  "resumo": "Termômetro de espeto com haste longa de aço inox e visor digital: você espeta no alimento e ele mostra a temperatura, de -50 °C a 300 °C, em °C ou °F. Serve para carne, frango, bolo, calda e outras receitas, e desliga sozinho para economizar bateria.",
+  "itens": [
+   "Mede de -50 °C a 300 °C",
+   "Haste longa em aço inox",
+   "Visor digital, leitura em °C ou °F",
+   "Desligamento automático"
+  ],
+  "video": "v/34.mp4",
+  "poster": "img/34_poster.jpg",
+  "fotos": [
+   "img/34_1.jpg",
+   "img/34_2.jpg",
+   "img/34_3.jpg"
+  ],
+  "ml": "https://meli.la/1Wnv6ZX",
+  "shopee": "",
+  "preco": "19,00",
+  "parcelas": "",
+  "preco_data": "02/12/2026"
+ },
+ {
+  "id": "35",
+  "nome": "Mini Ventilador Turbo Portátil 120 Níveis com Display",
+  "chamada": "Cabe na mão e dá vento de verdade no calor.",
+  "resumo": "Mini ventilador de mão com 120 níveis de velocidade que você ajusta nos botões, e um visor no cabo que mostra o nível. É silencioso, recarrega no cabo tipo C e vem com cordão para levar na bolsa, no carro ou na viagem. Boa ideia de presente de amigo secreto para o verão.",
+  "itens": [
+   "120 níveis de velocidade",
+   "Visor digital que mostra o nível",
+   "Silencioso",
+   "Recarregável no cabo tipo C, com cordão"
+  ],
+  "video": "v/35.mp4",
+  "poster": "img/35_poster.jpg",
+  "fotos": [
+   "img/35_1.jpg",
+   "img/35_2.jpg",
+   "img/35_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/6fjK1jSLYG",
+  "preco": "31,99",
+  "parcelas": "",
+  "preco_data": "02/12/2026"
  }
 ]
