@@ -787,5 +787,30 @@
   "preco": "29,99",
   "parcelas": "",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "32",
+  "nome": "Mangueira Mágica Expansível 30 m com Pistola 7 Jatos",
+  "chamada": "Vazia ela fica pequenininha; com água, estica até 30 metros.",
+  "resumo": "Mangueira expansível que fica curta e leve quando está vazia e estica até 30 metros quando você abre a torneira (o comprimento depende da pressão da água). Vem com pistola de 7 tipos de jato, do chuveirinho ao jato forte, para lavar carro, quintal e calçada ou regar as plantas. Quando a água fecha, ela encolhe de novo e é fácil de enrolar e guardar.",
+  "itens": [
+   "Estica até 30 metros com a pressão da água",
+   "Pistola com 7 tipos de jato",
+   "Encolhe sozinha e é fácil de guardar",
+   "Encaixe fácil na torneira"
+  ],
+  "video": "v/32.mp4",
+  "poster": "img/32_poster.jpg",
+  "fotos": [
+   "img/32_1.jpg",
+   "img/32_2.jpg",
+   "img/32_3.jpg",
+   "img/32_4.jpg"
+  ],
+  "ml": "https://meli.la/2g8zXgv",
+  "shopee": "",
+  "preco": "38,47",
+  "parcelas": "",
+  "preco_data": "02/12/2026"
  }
 ]
