@@ -812,5 +812,29 @@
   "preco": "38,47",
   "parcelas": "",
   "preco_data": "02/12/2026"
+ },
+ {
+  "id": "33",
+  "nome": "Mini Massageador Elétrico de Pescoço Recarregável",
+  "chamada": "Gruda no pescoço ou nas costas e faz massagem onde você estiver.",
+  "resumo": "Massageador portátil em formato de borboleta: gruda no pescoço, nos ombros ou nas costas e faz massagem por estímulos elétricos leves, com vários modos e níveis de intensidade que você ajusta nos botões. Tem visor que mostra o nível, recarrega no cabo USB e é pequeno, cabe na bolsa. Boa ideia de presente de amigo secreto.",
+  "itens": [
+   "Vários modos e níveis de intensidade",
+   "Visor que mostra o nível",
+   "Recarrega no cabo USB",
+   "Pequeno, cabe na bolsa"
+  ],
+  "video": "v/33.mp4",
+  "poster": "img/33_poster.jpg",
+  "fotos": [
+   "img/33_1.jpg",
+   "img/33_2.jpg",
+   "img/33_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/6L6TL3kKJt",
+  "preco": "23,99",
+  "parcelas": "",
+  "preco_data": "02/12/2026"
  }
 ]
