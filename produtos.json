@@ -762,5 +762,30 @@
   "preco": "69,54",
   "parcelas": "ou 18x de R$ 4,68 no cartão Mercado Pago",
   "preco_data": "01/12/2026"
+ },
+ {
+  "id": "31",
+  "nome": "Mini Liquidificador Portátil USB sem Fio",
+  "chamada": "Bate a vitamina onde você estiver, sem tomada.",
+  "resumo": "Liquidificador portátil e recarregável: carrega no cabo USB e funciona sem fio, então dá para bater vitamina, suco ou o shake da academia no trabalho, na academia ou em viagem. Tem 6 lâminas, é compacto e cabe na bolsa ou na mochila. Vem em várias cores e é uma boa ideia de presente de amigo secreto.",
+  "itens": [
+   "Sem fio: recarrega no cabo USB",
+   "6 lâminas para fruta, leite e shake",
+   "Compacto, cabe na bolsa ou na mochila",
+   "Várias cores"
+  ],
+  "video": "v/31.mp4",
+  "poster": "img/31_poster.jpg",
+  "fotos": [
+   "img/31_1.jpg",
+   "img/31_2.jpg",
+   "img/31_3.jpg",
+   "img/31_4.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/1W1CaONgXN",
+  "preco": "29,99",
+  "parcelas": "",
+  "preco_data": "01/12/2026"
  }
 ]
