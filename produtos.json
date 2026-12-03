@@ -884,5 +884,29 @@
   "preco": "31,99",
   "parcelas": "",
   "preco_data": "02/12/2026"
+ },
+ {
+  "id": "36",
+  "nome": "Lixador de Pés Elétrico Removedor de Calos",
+  "chamada": "Encostou no pé, ele gira e tira a pele grossa sem esforço.",
+  "resumo": "Lixador elétrico para os pés: o rolo de lixa gira e tira calo e pele grossa do calcanhar sem você fazer força. Vem com três lixas (fina, média e grossa), é recarregável por cabo USB, à prova d'água e tem visor que mostra a bateria. Acompanha acessórios de cuidado com os pés e escovinha para limpar.",
+  "itens": [
+   "3 lixas: fina, média e grossa",
+   "Recarregável por cabo USB",
+   "À prova d'água",
+   "Visor que mostra a bateria"
+  ],
+  "video": "v/36.mp4",
+  "poster": "img/36_poster.jpg",
+  "fotos": [
+   "img/36_1.jpg",
+   "img/36_2.jpg",
+   "img/36_3.jpg"
+  ],
+  "ml": "https://meli.la/2Aq6yQH",
+  "shopee": "",
+  "preco": "58,79",
+  "parcelas": "ou 18x de R$ 3,96 no cartão Mercado Pago",
+  "preco_data": "03/12/2026"
  }
 ]
