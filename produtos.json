@@ -908,5 +908,29 @@
   "preco": "58,79",
   "parcelas": "ou 18x de R$ 3,96 no cartão Mercado Pago",
   "preco_data": "03/12/2026"
+ },
+ {
+  "id": "37",
+  "nome": "Esponja Mágica de Melamina (kit 5, 10 ou 20)",
+  "chamada": "Risco de caneta na parede? Molhou, esfregou, sumiu.",
+  "resumo": "Esponja de melamina que limpa só com água, sem detergente nem produto químico. Tira risco de caneta e giz de cera da parede, marca de sapato no rodapé, encardido de interruptor, azulejo, box, tênis branco e mais. É só molhar, espremer o excesso e esfregar; dá para cortar no tamanho que quiser. Vem em kit de 5, 10 ou 20 unidades.",
+  "itens": [
+   "Limpa só com água, sem produto químico",
+   "Tira risco de caneta, marca de sapato e encardido",
+   "Dá para cortar no tamanho que quiser",
+   "Kit de 5, 10 ou 20 unidades"
+  ],
+  "video": "v/37.mp4",
+  "poster": "img/37_poster.jpg",
+  "fotos": [
+   "img/37_1.jpg",
+   "img/37_2.jpg",
+   "img/37_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/9AQgZhi2X5",
+  "preco": "11,99",
+  "parcelas": "",
+  "preco_data": "03/12/2026"
  }
 ]
