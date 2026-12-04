@@ -932,5 +932,29 @@
   "preco": "11,99",
   "parcelas": "",
   "preco_data": "03/12/2026"
+ },
+ {
+  "id": "38",
+  "nome": "Gel de Limpeza para Carro, Teclado e Eletrônicos",
+  "chamada": "Aperta no painel, puxa e a poeira sai toda grudada no gel.",
+  "resumo": "Gel de limpeza com textura de massinha: você aperta no painel do carro, na saída de ar, no porta-copos ou no teclado e, quando puxa, a poeira e as migalhas saem grudadas nele. Entra nos vãos onde pano e escova não chegam e pode ser usado várias vezes. Vem 1 unidade por embalagem.",
+  "itens": [
+   "Pega poeira e migalha dos vãos",
+   "Painel, saída de ar, porta-copos e teclado",
+   "Reutilizável",
+   "1 unidade por embalagem"
+  ],
+  "video": "v/38.mp4",
+  "poster": "img/38_poster.jpg",
+  "fotos": [
+   "img/38_1.jpg",
+   "img/38_2.jpg",
+   "img/38_3.jpg"
+  ],
+  "ml": "https://meli.la/1LDNkPt",
+  "shopee": "",
+  "preco": "13,91",
+  "parcelas": "",
+  "preco_data": "03/12/2026"
  }
 ]
