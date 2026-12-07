@@ -956,5 +956,29 @@
   "preco": "13,91",
   "parcelas": "",
   "preco_data": "03/12/2026"
+ },
+ {
+  "id": "39",
+  "nome": "Suporte Nicho para Micro-ondas e Air Fryer 60 cm (Madeira e Aço)",
+  "chamada": "Sobe o micro-ondas e a air fryer pra parede e ganha a bancada inteira.",
+  "resumo": "Prateleira dupla de parede em estilo industrial: o micro-ondas fica embaixo e a air fryer, o forno elétrico ou a cafeteira em cima, e a bancada fica livre. Vem com 2 tábuas de pinus maciço envernizado de 60 x 30 cm, 2 suportes de aço com pintura eletrostática e os parafusos e buchas para instalar. Altura livre de 32 cm entre as tábuas.",
+  "itens": [
+   "2 tábuas de pinus maciço 60 x 30 cm",
+   "Suportes de aço com pintura eletrostática",
+   "32 cm de altura livre para o micro-ondas",
+   "Parafusos e buchas inclusos"
+  ],
+  "video": "v/39.mp4",
+  "poster": "img/39_poster.jpg",
+  "fotos": [
+   "img/39_1.jpg",
+   "img/39_2.jpg",
+   "img/39_3.jpg"
+  ],
+  "ml": "https://meli.la/126KoSE",
+  "shopee": "",
+  "preco": "239,00",
+  "parcelas": "ou 8x de R$ 29,88 no cartão Mercado Pago",
+  "preco_data": "07/12/2026"
  }
 ]
