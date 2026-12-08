@@ -980,5 +980,29 @@
   "preco": "239,00",
   "parcelas": "ou 8x de R$ 29,88 no cartão Mercado Pago",
   "preco_data": "07/12/2026"
+ },
+ {
+  "id": "40",
+  "nome": "Lavadora de Alta Pressão Portátil 48V sem Fio (2 Baterias)",
+  "chamada": "Lava carro, roda e calçada sem procurar tomada.",
+  "resumo": "Lava-jato portátil em formato de pistola que funciona na bateria, sem fio: dá para lavar o carro, a moto, as rodas, a calçada e a parede longe da tomada. O kit vem com 2 baterias, carregador bivolt, maleta, mangueira de entrada de 5 m com filtro, jarro de espuma, haste de extensão de metal e bicos de jato concentrado e em leque.",
+  "itens": [
+   "Sem fio: funciona na bateria (vem com 2)",
+   "Mangueira de entrada de 5 m com filtro",
+   "Jarro de espuma e bicos de jato e leque",
+   "Maleta e carregador bivolt"
+  ],
+  "video": "v/40.mp4",
+  "poster": "img/40_poster.jpg",
+  "fotos": [
+   "img/40_1.jpg",
+   "img/40_2.jpg",
+   "img/40_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/1qeDV2O3B4",
+  "preco": "99,99",
+  "parcelas": "",
+  "preco_data": "08/12/2026"
  }
 ]
