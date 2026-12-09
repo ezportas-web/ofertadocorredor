@@ -1073,5 +1073,28 @@
     "preco": "149,90",
     "parcelas": "ou 18x de R$ 10,12 no cartão Mercado Pago",
     "preco_data": "09/12/2026"
+  },
+  {
+    "id": "44",
+    "nome": "Removedor de Bolinhas e Fiapos de Roupa Elétrico (Papa Bolinha)",
+    "chamada": "Blusa cheia de bolinha volta a parecer nova.",
+    "resumo": "Aparelho elétrico que tira as bolinhas e os fiapos de blusas, moletons, calças, cobertores e sofá. É só passar sobre o tecido: as lâminas cortam as bolinhas e elas ficam presas no depósito transparente, que abre para esvaziar. Funciona ligado na tomada (bivolt) e vem com escovinha de limpeza.",
+    "itens": [
+      "Tira bolinhas e fiapos sem estragar o tecido",
+      "Depósito transparente que abre para esvaziar",
+      "Blusa, moletom, cobertor e sofá"
+    ],
+    "video": "v/44.mp4",
+    "poster": "img/44_poster.jpg",
+    "fotos": [
+      "img/44_1.jpg",
+      "img/44_2.jpg",
+      "img/44_3.jpg"
+    ],
+    "ml": "",
+    "shopee": "https://s.shopee.com.br/50bH7R6dYg",
+    "preco": "48,00",
+    "parcelas": "",
+    "preco_data": "09/12/2026"
   }
 ]
