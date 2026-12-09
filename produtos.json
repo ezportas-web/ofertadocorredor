@@ -1004,5 +1004,28 @@
   "preco": "99,99",
   "parcelas": "",
   "preco_data": "08/12/2026"
+ },
+ {
+  "id": "41",
+  "nome": "Kit 15 Sacos a Vácuo com Bomba Elétrica",
+  "chamada": "Edredom e casaco ocupando um quarto do espaço.",
+  "resumo": "Kit com 15 sacos a vácuo em 3 tamanhos (5 P, 5 M e 5 G) e uma bomba elétrica: coloca a roupa, fecha o zíper, encaixa a bomba na válvula e ela puxa o ar até o saco ficar fininho. Bom para edredom, cobertor, casaco e mala de viagem.",
+  "itens": [
+   "15 sacos em 3 tamanhos (P, M e G)",
+   "Bomba elétrica que puxa o ar sozinha",
+   "Edredom, cobertor, casaco e mala de viagem"
+  ],
+  "video": "v/41.mp4",
+  "poster": "img/41_poster.jpg",
+  "fotos": [
+   "img/41_1.jpg",
+   "img/41_2.jpg",
+   "img/41_3.jpg"
+  ],
+  "ml": "https://meli.la/1fygEPN",
+  "shopee": "",
+  "preco": "158,90",
+  "parcelas": "ou 7x de R$ 22,70 no cartão Mercado Pago",
+  "preco_data": "09/12/2026"
  }
 ]
