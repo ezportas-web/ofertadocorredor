@@ -1027,5 +1027,28 @@
   "preco": "158,90",
   "parcelas": "ou 7x de R$ 22,70 no cartão Mercado Pago",
   "preco_data": "09/12/2026"
+ },
+ {
+  "id": "42",
+  "nome": "Mini Compressor de Ar Portátil Digital Recarregável",
+  "chamada": "Pneu baixo e nenhum posto por perto.",
+  "resumo": "Compressor de ar portátil com visor digital e bateria recarregável (cabo USB-C). Encaixa no bico, você escolhe a pressão no visor e ele enche: pneu de carro, moto, bicicleta e bola. Tem lanterna e vem com bicos adaptadores.",
+  "itens": [
+   "Visor digital mostra a pressão do pneu",
+   "Escolhe a pressão em PSI ou bar",
+   "Carro, moto, bicicleta e bola; tem lanterna"
+  ],
+  "video": "v/42.mp4",
+  "poster": "img/42_poster.jpg",
+  "fotos": [
+   "img/42_1.jpg",
+   "img/42_2.jpg",
+   "img/42_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/8fUZDcBcsp",
+  "preco": "59,98",
+  "parcelas": "ou 11x de R$ 6,30 no cartão",
+  "preco_data": "09/12/2026"
  }
 ]
