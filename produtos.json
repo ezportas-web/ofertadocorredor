@@ -1142,5 +1142,51 @@
   "preco": "59,90",
   "parcelas": "ou 11x de R$ 6,29 no cartão",
   "preco_data": "10/12/2026"
+ },
+ {
+  "id": "47",
+  "nome": "Mop Spray Vanova 360 com Reservatório de 800 ml",
+  "chamada": "Aperta o gatilho, ele borrifa e você já passa. Sem balde.",
+  "resumo": "Mop spray com reservatório de 800 ml no próprio cabo: aperta o gatilho, ele borrifa o líquido no chão e você já passa o pano, sem balde e sem torcer. Cabeça giratória 360° para cantos e embaixo de móveis, cabo de alumínio leve e 3 refis de microfibra laváveis. Serve para porcelanato, laminado, vinílico e madeira selada.",
+  "itens": [
+   "Reservatório de 800 ml no cabo: borrifa no gatilho",
+   "Cabeça giratória 360° que entra embaixo dos móveis",
+   "3 refis de microfibra laváveis e cabo de alumínio"
+  ],
+  "video": "v/47.mp4",
+  "poster": "img/47_poster.jpg",
+  "fotos": [
+   "img/47_1.jpg",
+   "img/47_2.jpg",
+   "img/47_3.jpg"
+  ],
+  "ml": "https://meli.la/16mJZUT",
+  "shopee": "",
+  "preco": "134,99",
+  "parcelas": "ou 18x de R$ 9,11 no cartão Mercado Pago",
+  "preco_data": "10/12/2026"
+ },
+ {
+  "id": "48",
+  "nome": "Cozedor de Ovos Elétrico a Vapor (até 7 ovos)",
+  "chamada": "Põe água, tampa e liga: o ovo sai no ponto.",
+  "resumo": "Cozedor de ovos elétrico a vapor: coloca um pouco de água, até 7 ovos, tampa e liga. A luz apaga quando a água acaba, sinal de que o cozimento terminou. O copo dosador que acompanha define o ponto: mole, macio ou bem cozido, conforme a quantidade de água. Compacto, 110V ou 220V, em amarelo, rosa, azul ou branco. Na Shopee, nota 4,9 e mais de 7 mil vendidos.",
+  "itens": [
+   "Até 7 ovos de uma vez, no vapor",
+   "O ponto (mole ou bem cozido) é escolhido pela água",
+   "Luz apaga quando termina; 110V ou 220V"
+  ],
+  "video": "v/48.mp4",
+  "poster": "img/48_poster.jpg",
+  "fotos": [
+   "img/48_1.jpg",
+   "img/48_2.jpg",
+   "img/48_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/6q2wtYKv20",
+  "preco": "47,89",
+  "parcelas": "ou 9x de R$ 6,06 no cartão",
+  "preco_data": "10/12/2026"
  }
 ]
