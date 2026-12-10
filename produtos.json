@@ -1119,5 +1119,28 @@
   "preco": "75,89",
   "parcelas": "ou 18x de R$ 5,11 no cartão Mercado Pago",
   "preco_data": "10/12/2026"
+ },
+ {
+  "id": "46",
+  "nome": "Frigideira Antiaderente de Cerâmica 24 cm (Indução)",
+  "chamada": "O ovo escorrega e nada gruda.",
+  "resumo": "Frigideira de 24 cm com revestimento antiaderente de cerâmica granitada: ovo, queijo e panqueca soltam sem grudar e a limpeza é rápida. Fundo que funciona em todos os fogões, inclusive cooktop de indução, elétrico e vitrocerâmico. Cabo verde ou cinza. Da loja oficial na Shopee, com entrega Full.",
+  "itens": [
+   "Antiaderente de cerâmica: o ovo solta sem grudar",
+   "Funciona em fogão a gás, elétrico e indução",
+   "24 cm, cabo verde ou cinza"
+  ],
+  "video": "v/46.mp4",
+  "poster": "img/46_poster.jpg",
+  "fotos": [
+   "img/46_1.jpg",
+   "img/46_2.jpg",
+   "img/46_3.jpg"
+  ],
+  "ml": "",
+  "shopee": "https://s.shopee.com.br/6L6g28Mtpd",
+  "preco": "59,90",
+  "parcelas": "ou 11x de R$ 6,29 no cartão",
+  "preco_data": "10/12/2026"
  }
 ]
